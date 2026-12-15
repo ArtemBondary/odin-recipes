@@ -1,0 +1,24 @@
+@import "normalize.css";
+
+*{
+    float: left;
+}
+
+.main_styles{
+    background-color: #FFF8EC;
+    color: #29251F;
+}
+.header_logo_box{
+    background-color: #E95738;
+  display: flex;             
+  align-items: center;        
+  gap: 15px;                  
+  text-decoration: none;      
+  flex-shrink: 0;             
+}
+
+.logo img { 
+width: auto;
+height: 120px;
+display: block;
+}
