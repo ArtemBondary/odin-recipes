@@ -1,15 +1,19 @@
-@import "normalize.css";
+@import url("./node_modules/normalize.css/normalize.css");
 
-*{
-    float: left;
+*   {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
 }
 
 .main_styles{
     background-color: #FFF8EC;
     color: #29251F;
 }
-.header_logo_box{
+header {
     background-color: #E95738;
+    width: 100%;
+    border-radius: 0px,0px,25px,25px;
   display: flex;             
   align-items: center;        
   gap: 15px;                  
