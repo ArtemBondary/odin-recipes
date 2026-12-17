@@ -1,6 +1,7 @@
 @import url("./node_modules/normalize.css/normalize.css");
 
-*   {
+*, *::after,
+*::before {
     box-sizing: border-box;
     padding: 0;
     margin: 0;
